@@ -1,6 +1,6 @@
 # Modelling Text Similarity as Time-Sensitive Networks
 
-Code, derived data and results for Brottrager, *Modelling Text Similarity as Time-Sensitive Networks* (Digital Scholarship in the Humanities).
+Code, derived data and results for my paper, *Modelling Text Similarity as Time-Sensitive Networks* (Digital Scholarship in the Humanities).
 
 ## Structure
 
@@ -47,8 +47,7 @@ communities can differ slightly between igraph versions.
 
 ## Notes
 
-- Similarities are computed per doc2vec model and then averaged over the five models. Text
-  vectors are not averaged across models, because each model has its own coordinate system.
+- Similarities are computed per doc2vec model and then averaged over the five models.
 - The control models were trained with the same seeds as the main models; the Mantel test
   therefore checks reproducibility of training. Agreement between different seeds is reported
   separately in the notebook.
