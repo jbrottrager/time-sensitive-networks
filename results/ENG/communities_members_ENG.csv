@@ -1,0 +1,680 @@
+key,community,year,indegree,author,author_firstname,genre
+OROONOKO_Q2453934,8,1688,5,Behn,Aphra,"(['literature'], ['novel', 'novella'])"
+THE_FAIR_JILT_Q18393398,8,1688,4,Behn,Aphra,novella
+THE_HISTORY_OF_THE_NUN_Q7739821,8,1689,1,Behn,Aphra,"([], ['short story'])"
+VERTUE_REWARDED_Q104811485,8,1693,4,NA,NA,novel
+A_TALE_OF_A_TUB_Q2353123,8,1704,3,Swift,Jonathan,prose satire
+THE_BATTLE_OF_THE_BOOKS_Q7715895,8,1704,4,Swift,Jonathan,"(['polemical lampoon'], [])"
+THE_CONSOLIDATOR_Q60753482,8,1705,5,Defoe,Daniel,novel
+THE_BICKERSTAFF_PAPERS_noWikiID,8,1708,2,Swift,Jonathan,prose satire
+HISTORY_OF_JOHN_BULL_noWikiID,8,1712,3,Arbuthnot,John,prose satire
+LOVE_INTRIGUES_noWikiID,8,1713,4,Barker,Jane,novel
+THE_ADVENTURES_OF_RIVELLA_Q85806338,8,1714,3,Manley,Delarivier,novel
+EXILUS_noWikiID,8,1715,5,Barker,Jane,
+LOVE_IN_EXCESS;_OR_THE_FATAL_ENQUIRY_Q1588738,8,1719,3,Haywood,Eliza,"(['romance novel'], [])"
+ROBINSON_CRUSOE_Q483034,8,1719,6,Defoe,Daniel,"(['developmental novel', 'autobiography', 'robinsonade', 'adventure fiction', 'pirate fiction'], ['novel'])"
+THE_KING_OF_THE_PIRATES_noWikiID,8,1719,3,Defoe,Daniel,narrative
+CAPTAIN_SINGLETON_Q1728631,8,1720,4,Defoe,Daniel,"(['picaresque novel', 'pirate fiction'], ['novel'])"
+MEMOIRS_OF_A_CAVALIER_Q6815274,8,1720,2,Defoe,Daniel,"(['historical fiction'], ['novel'])"
+A_JOURNAL_OF_THE_PLAGUE_YEAR_Q1215399,8,1722,1,Defoe,Daniel,"(['epistolary novel', 'historical novel'], [])"
+MOLL_FLANDERS_Q612523,8,1722,2,Defoe,Daniel,"(['picaresque novel'], ['novel'])"
+THE_HISTORY_AND_REMARKABLE_LIFE_OF_THE_TRULY_HONOURABLE_COL_noWikiID,8,1722,4,Defoe,Daniel,novel
+A_PATCH-WORK_SCREEN_FOR_THE_LADIES_noWikiID,8,1723,3,Barker,Jane,
+ROXANA_Q3825485,8,1724,4,Defoe,Daniel,novel
+THE_REFORM'D_COQUET_Q7760024,8,1724,3,Davys,Mary,"([], ['novel', 'novella'])"
+FANTOMINA_Q5434405,8,1725,1,Haywood,Eliza,"(['romantic fiction'], ['novel'])"
+GULLIVER'S_TRAVELS_Q181488,8,1726,3,Swift,Jonathan,"(['satire', 'fantasy', 'dystopian fiction'], ['novel'])"
+A_MODEST_PROPOSAL_Q264143,8,1729,0,Swift,Jonathan,"(['essay', 'polemical lampoon'], [])"
+A_COMPLETE_COLLECTION_OF_GENTEEL_AND_INGENIOUS_CONVERSATION_Q4656050,8,1738,1,Swift,Jonathan,satire
+PAMELA_OR_VIRTUE_REWARDED_Q2048624,8,1740,7,Richardson,Samuel,"(['epistolary novel', 'education novel'], ['novel'])"
+AN_APOLOGY_FOR_THE_LIFE_OF_MRS._SHAMELA_ANDREWS_Q2743569,8,1741,0,Fielding,Henry,"(['parody', 'epistolary novel'], [])"
+THE_ANTI-PAMELA_Q7713932,8,1741,5,Haywood,Eliza,"(['parody', 'epistolary novel'], [])"
+JOSEPH_ANDREWS_Q784226,8,1742,9,Fielding,Henry,"(['comic novel'], ['novel'])"
+JONATHAN_WILD_noWikiID,8,1743,2,Fielding,Henry,novel
+FORTUNATE_FOUNDLINGS_noWikiID,8,1744,3,Haywood,Eliza,novel
+THE_ADVENTURES_OF_DAVID_SIMPLE_noWikiID,8,1744,6,Fielding,Sarah,
+CLARISSA_Q980534,8,1748,4,Richardson,Samuel,"(['epistolary novel'], ['novel'])"
+FANNY_HILL_Q1395765,8,1748,0,Cleland,John,"(['LGBT-related literature', 'erotica'], ['novel'])"
+THE_ADVENTURES_OF_RODERICK_RANDOM_Q7712626,8,1748,5,Smollett,Tobias,"([], ['novel'])"
+A_JOURNEY_FROM_THIS_WORLD_TO_THE_NEXT_noWikiID,8,1749,1,Fielding,Henry,novel
+"THE_GOVERNESS;_OR,_THE_LITTLE_FEMALE_ACADEMY_Q7737400",8,1749,1,Fielding,Sarah,"([], ['novel'])"
+"THE_HISTORY_OF_TOM_JONES,_A_FOUNDLING_Q248096",8,1749,8,Fielding,Henry,"(['Bildungsroman', 'picaresque novel'], ['novel'])"
+THE_ADVENTURES_OF_PEREGRINE_PICKLE_Q7712607,8,1751,3,Smollett,Tobias,"([], ['novel'])"
+THE_HISTORY_OF_MISS_BETSY_THOUGHTLESS_noWikiID,8,1751,3,Haywood,Eliza,novel
+THE_LIFE_OF_HARRIOT_STUART_noWikiID,8,1751,2,Lennox,Charlotte,
+THE_FEMALE_QUIXOTE_Q1404172,8,1752,5,Lennox,Charlotte,"(['education novel', 'satirical fiction'], ['novel'])"
+THE_HISTORY_OF_JACK_CONNOR_noWikiID,8,1752,4,Chaigneau,William,
+THE_HISTORY_OF_SIR_CHARLES_GRANDISON_Q3521260,8,1753,4,Richardson,Samuel,"(['epistolary novel'], [])"
+THE_LIFE_OF_JOHN_BUNCLE_noWikiID,8,1756,3,Amory,Thomas,novel
+A_POLITICAL_ROMANCE_Q4658949,8,1759,0,Sterne,Laurence,"([], ['novel'])"
+"THE_HISTORY_OF_RASSELAS,_PRINCE_OF_ABYSSINIA_Q3419875",8,1759,1,Johnson,Samuel,"(['apologue'], ['novel', 'novella'])"
+THE_HISTORY_OF_THE_COUNTESS_OF_DELLWYN_Q19902681,8,1759,0,Fielding,Sarah,"([], ['novel'])"
+THE_LIFE_AND_OPINIONS_OF_TRISTRAM_SHANDY_GENTLEMAN_Q1164083,8,1759,2,Sterne,Laurence,"(['satirical fiction', 'picaresque novel', 'metafiction'], ['novel'])"
+THE_MEMOIRS_OF_MISS_SIDNEY_BIDULPH_Q124661412,8,1761,9,Sheridan,Frances,novel
+LONGSWORD_(NOVEL)_Q104859091,8,1762,1,Leland,Thomas,novel
+MILLENIUM_HALL_Q6858753,8,1762,5,Scott,Sarah,"(['fantasy'], ['novel'])"
+LIFE_AND_ADVENTURES_OF_PETER_WILKINS_noWikiID,8,1763,3,Paltock,Robert,novel
+THE_CASTLE_OF_OTRANTO_Q548576,8,1764,0,Walpole,Horace,"(['Gothic novel'], [])"
+THE_FOOL_OF_QUALITY_Q7734703,8,1765,3,Brooke,Henry,"([], ['novel'])"
+THE_HISTORY_OF_LITTLE_GOODY_TWO-SHOES_Q12060236,8,1765,0,Newbery,John,children's book
+THE_VICAR_OF_WAKEFIELD_Q1196205,8,1766,7,Goldsmith,Oliver,"(['sentimental novel'], ['novel'])"
+MEMOIRS_OF_A_MAGDALEN_Q6815279,8,1767,1,Kelly,Hugh,"([], ['novel'])"
+A_SENTIMENTAL_JOURNEY_THROUGH_FRANCE_AND_ITALY_Q768792,8,1768,1,Sterne,Laurence,"(['imaginary voyage'], ['novel'])"
+THE_HISTORY_OF_EMILY_MONTAGUE_Q42191035,8,1769,2,Mandeville,Julia,"(['epistolary novel', 'sentimental novel'], ['novel'])"
+THE_MAN_OF_FEELING_Q7750109,8,1771,1,Mackenzie,Henry,"([], ['novel'])"
+THE_OLD_ENGLISH_BARON_Q3796165,8,1777,1,Reeve,Clara,"(['Gothic novel'], [])"
+HYMNS_IN_PROSE_FOR_CHILDREN_Q9005648,8,1781,0,Barbauld,Anna Laetitia,children's book
+THE_EXPEDITION_OF_HUMPHRY_CLINKER_Q3203413,4,1771,4,Smollett,Tobias,"(['epistolary novel'], ['novel'])"
+EMMA_OR_THE_UNFORTUNATE_ATTACHMENT_noWikiID,4,1773,7,Cavendish,Georgiana,novel
+EVELINA_Q1635110,4,1778,8,Burney,Fanny,"(['epistolary novel'], ['novel'])"
+LOVE_AND_MADNESS_Q6691643,4,1780,1,Croft,Herbert,"([], ['novel'])"
+THE_TRIUMPH_OF_PRUDENCE_OVER_PASSION_noWikiID,4,1781,2,NA,NA,
+CECILIA_Q3233990,4,1782,8,Burney,Frances,"(['novel'], ['novel'])"
+THE_HISTORY_OF_SANDFORD_AND_MERTON_Q7739806,4,1783,5,Day,Thomas,children's book
+LIFE_AND_PERAMBULATIONS_OF_A_MOUSE_noWikiID,4,1784,1,Kilner,Dorothy,children's book
+THE_ADVENTURES_OF_ANTHONY_VARNISH_noWikiID,4,1786,3,Johnstone,Charles,
+VATHEK_Q54548,4,1786,1,Beckford,William,"(['fantasy', 'Oriental fantasy', 'Gothic fiction', 'fiction', 'narration'], ['novel'])"
+ADVENTURES_OF_A_PINCUSHION_noWikiID,4,1788,1,Kilner,Mary Ann,children's book
+EMMELINE_Q5373421,4,1788,9,Smith,Charlotte,"(['Gothic fiction'], ['novel'])"
+MARY_A_FICTION_Q2900963,4,1788,3,Wollstonecraft,Mary,"([], ['novel'])"
+THE_CASTLES_OF_ATHLIN_AND_DUNBAYNE_Q7721600,4,1789,3,Radcliffe,Ann,"(['Gothic fiction'], ['novel'])"
+THE_INTERESTING_NARRATIVE_OF_THE_LIFE_OF_OLAUDAH_EQUIANO_Q7742270,4,1789,0,Equiano,Olaudah,"(['autobiography'], [])"
+A_SICILIAN_ROMANCE_Q979649,4,1790,4,Radcliffe,Ann,"(['Gothic fiction'], ['novel'])"
+A_SIMPLE_STORY_Q4659531,4,1791,5,Inchbald,Elizabeth,"([], ['novel'])"
+CELESTINA_Q583705,4,1791,9,Smith,Charlotte,"(['drama', 'comedy'], ['play', 'novel'])"
+CHARLOTTE_TEMPLE_noWikiID,4,1791,0,Rowson,Susanna Hswell,novel
+ORIGINAL_STORIES_FROM_REAL_LIFE_Q2705647,4,1791,0,Wollstonecraft,Mary,"([""children's literature""], [])"
+THE_ROMANCE_OF_THE_FOREST_Q3406503,4,1791,8,Radcliffe,Ann,"(['sentimental novel', 'romantic fiction', 'Gothic fiction', 'thriller'], ['novel'])"
+ANNA_ST_IVES_noWikiID,4,1792,5,Holfcroft,Thomas,novel
+THE_CASTLE_OF_WOLFENBACH_Q3520218,4,1793,2,Parsons,Eliza,"(['Gothic novel'], [])"
+THE_OLD_MANOR_HOUSE_Q96409526,4,1793,10,Smith,Charlotte,novel
+CALEB_WILLIAMS_Q7784409,4,1794,1,Godwin,William,novel
+ST_LEON_Q7589523,4,1794,9,Godwin,William,novel
+THE_ADVENTURES_OF_HUGH_TREVOR_noWikiID,4,1794,4,Holcroft,Thomas,novel
+THE_MYSTERIES_OF_UDOLPHO_Q2600909,4,1794,4,Radcliffe,Ann,"(['romantic fiction', 'horror fiction', 'thriller', 'Gothic fiction', 'fantasy'], ['novel'])"
+SECRESY_noWikiID,4,1795,1,Fenwick,Eliza,novel
+CAMILLA_Q2934813,4,1796,2,Burney,Fanny,"([], ['novel'])"
+EVENINGS_AT_HOME_Q5416654,4,1796,2,Aikin/Barbauld,John/Anna Laetitia,"([], ['novel'])"
+HERMSPRONG_Q5742104,4,1796,0,Bage,Robert,"([], ['novel'])"
+MEMOIRS_OF_EMMA_COURTNEY_Q2395365,4,1796,1,Hays,Mary,"([], ['novel'])"
+NATURE_AND_ART_Q48770862,4,1796,2,Inchbald,Elizabeth,"([], ['novel'])"
+THE_CHILDREN_OF_THE_ABBEY_Q7722505,4,1796,6,Roche,Regina Maria,"(['Gothic fiction'], ['novel'])"
+THE_MONK_Q2659564,4,1796,4,Lewis,Matthew Gregory,"(['Gothic novel', 'speculative/fantastic fiction novel'], [])"
+THE_PARENT'S_ASSISTANT_Q3522169,4,1796,3,Edgeworth,Maria,collection of children's stories
+THE_HORRORS_OF_OAKENDALE_ABBEY_Q7740333,4,1797,0,Carlisle,Anthony,"(['Gothic fiction'], ['novel'])"
+THE_ITALIAN_(RADCLIFFE_NOVEL)_Q3204370,4,1797,2,Radcliffe,Ann,"(['sentimental novel', 'romantic fiction', 'thriller', 'Gothic fiction'], ['novel'])"
+MARIA_OR_THE_WRONGS_OF_WOMAN_Q890170,4,1798,1,Wollstonecraft,Mary,"(['Gothic novel'], [])"
+ARTHUR_MERVYN_Q4799713,4,1799,3,Brown,Arthur Mervyn,"(['Gothic novel'], [])"
+CASTLE_RACKRENT_Q5050238,4,1800,1,Edgeworth,Maria,"(['political novel', 'historical fiction'], ['novel'])"
+POPULAR_TALES_noWikiID,4,1800,6,Edgeworth,Maria,collection of stories
+BELINDA_noWikiID,4,1801,3,Edgeworth,Maria,novel
+THE_FATHER_AND_DAUGHTER_Q65052285,4,1801,2,Opie,Amelia,novel
+MORAL_TALES_noWikiID,4,1802,2,Edgeworth,Maria,collection of stories
+MEMOIRS_OF_CARWIN_THE_BILOQUIST_Q6815263,4,1803,0,Brown,Charles Brockden,story fragment
+ADELINE_MOWBRAY_Q65083334,4,1804,4,Opie,Amelia,novel
+CITY_SCENES_noWikiID,4,1806,0,Taylor/Taylor,Anne/Jane,children's book
+THE_WILD_IRISH_GIRL_Q7774872,4,1806,2,Sydney,Morgan,"(['epistolary novel'], [])"
+TALES_FROM_SHAKESPEARE_Q589197,4,1807,1,Lamb/Lamb,Charles/Mary,children's stories
+ENNUI_Q117149111,4,1809,2,Edgeworth,Maria,"([], ['novel'])"
+THE_HISTORY_OF_THE_FAIRCHILD_FAMILY_Q7739822,4,1810,1,Sherwood,Mary Martha,children's book
+THE_SCOTTISH_CHIEFS_noWikiID,4,1810,3,Porter,Jane,novel
+ZASTROZZI_Q8067086,4,1810,0,Shelley,Percy Bysshe,"(['Gothic fiction'], ['novel'])"
+TALES_OF_FASHIONABLE_LIFE_noWikiID,6,1809,6,Edgeworth,Maria,
+SELF-CONTROL_(NOVEL)_Q3478102,6,1811,9,Brunton,Mary,"([], ['novel'])"
+SENSE_AND_SENSIBILITY_Q274744,6,1811,6,Austen,Jane,"(['Bildungsroman', 'romantic fiction'], ['novel'])"
+THE_ABSENTEE_Q7712149,6,1812,0,Edgeworth,Maria,"(['political novel'], [])"
+PRIDE_AND_PREJUDICE_Q170583,6,1813,8,Austen,Jane,"(['novel of manners', 'satirical fiction', 'psychological fiction', 'romantic fiction'], ['novel'])"
+THE_HEROINE_noWikiID,6,1813,4,Barrett,Eaton Stannard,novel
+COELEBS_IN_SEARCH_OF_A_WIFE_Q5140605,6,1814,1,Moore,Hannah,"([], ['novel'])"
+DISCIPLINE_noWikiID,6,1814,6,Brunton,Mary,novel
+MANSFIELD_PARK_Q469690,6,1814,3,Austen,Jane,"(['romantic fiction'], ['novel'])"
+PATRONAGE_(NOVEL)_Q7148133,6,1814,4,Edgeworth,Maria,"([], ['novel'])"
+WAVERLEY_Q678251,6,1814,7,Scott,Walter,"(['historical novel', 'picaresque novel', 'Bildungsroman'], [])"
+EMMA_(NOVEL)_Q223880,6,1815,6,Austen,Jane,"(['romantic fiction'], ['novel'])"
+GUY_MANNERING_Q2288976,6,1815,6,Scott,Walter,"(['historical novel'], [])"
+GLENARVON_Q3771960,6,1816,7,Lamb,Caroline,"(['novel'], ['novel'])"
+HEADLONG_HALL_Q5689829,6,1816,2,Peacock,Thomas Love,"([], ['novel'])"
+OLD_MORTALITY_Q3234969,6,1816,9,Scott,Walter,"(['historical novel'], [])"
+THE_ANTIQUARY_Q1157183,6,1816,4,Scott,Walter,"(['Gothic fiction', 'historical fiction'], ['novel'])"
+THE_BLACK_DWARF_noWikiID,6,1816,1,Scott,Walter,novel
+HARRINGTON_noWikiID,6,1817,4,Edgeworth,Maria,
+PERSUASION_(NOVEL)_Q333179,6,1817,1,Austen,Jane,"(['romantic fiction'], ['novel'])"
+ROB_ROY_Q2156104,6,1817,4,Scott,Walter,"(['historical novel', 'Bildungsroman'], [])"
+SANDITON_Q3180417,6,1817,0,Austen,Jane,novel 
+FRANKENSTEIN_Q150827,6,1818,7,Shelley,Mary Wollstonecraft,"(['epistolary novel', 'body horror literature', 'Gothic fiction', 'science fiction', 'fantasy'], ['novel'])"
+MARRIAGE_noWikiID,6,1818,1,Ferrier,Susan,novel
+NIGHTMARE_ABBEY_Q4054406,6,1818,2,Peacock,Thomas Love,"(['Gothic novel'], [])"
+NORTHANGER_ABBEY_Q477508,6,1818,0,Austen,Jane,"(['romantic fiction'], ['novel'])"
+THE_BROWNIE_OF_BODSBECK_Q96408508,6,1818,3,Hogg,James,novel
+THE_FAIRCHILD_FAMILY_noWikiID,6,1818,2,Sherwood,Mary Martha,children's book
+THE_HEART_OF_MIDLOTHIAN_Q2091094,6,1818,8,Scott,Walter,"(['historical novel'], ['novel'])"
+A_LEGEND_OF_MONTROSE_Q3549611,6,1819,4,Scott,Walter,"(['historical novel'], [])"
+THE_BRIDE_OF_LAMMERMOOR_Q2659725,6,1819,5,Scott,Walter,"(['historical fiction'], ['novel'])"
+THE_VAMPYRE_Q509070,6,1819,2,Polidori,John William,"(['Gothic fiction', 'vampire fiction', 'horror fiction'], ['short story'])"
+ANTAR_noWikiID,6,1820,0,Hamilton,Terrick,novel
+IVANHOE_Q840974,6,1820,3,Scott,Walter,"(['historical fiction'], ['novel'])"
+MATHILDA_Q3851863,6,1820,1,Shelley,Mary,novella
+MELMOTH_THE_WANDERER_Q1475956,6,1820,4,Maturin,Charles Robert,"(['Gothic novel'], [])"
+THE_ABBOT_Q2717772,6,1820,7,Scott,Walter,"(['historical novel'], [])"
+THE_MONASTERY_Q3224650,6,1820,4,Scott,Walter,"(['historical fiction'], ['novel'])"
+WINTER_EVENING_TALES_Q96415343,6,1820,0,Barr,Amelia E.,collection of narratives
+ANNALS_OF_THE_PARISH_Q4767877,6,1821,2,Galt,John,"([], ['novel'])"
+CONFESSIONS_OF_AN_ENGLISH_OPIUM-EATER_Q1610128,6,1821,0,De Quincey,Thomas,"(['autobiography'], [])"
+KENILWORTH_Q2600597,6,1821,2,Scott,Walter,"(['historical novel'], [])"
+THE_AYRSHIRE_LEGATEES_noWikiID,6,1821,1,Galt,John,narrative
+THE_FORTUNES_OF_NIGEL_Q3230799,6,1822,5,Scott,Walter,"(['historical novel'], [])"
+THE_PIRATE_(NOVEL)_Q3225628,6,1822,1,Scott,Walter,"(['historical fiction', 'pirate fiction'], [])"
+THE_PROVOST_noWikiID,6,1822,0,Galt,John,novel
+THE_THREE_PERILS_OF_MAN_Q96409659,6,1822,3,Hogg,James,novel
+LIBER_AMORIS_noWikiID,6,1823,0,Hazlitt,William,
+QUENTIN_DURWARD_Q2469230,6,1823,5,Scott,Walter,"(['historical novel'], [])"
+RINGAN_GILHAIZE_noWikiID,6,1823,1,Galt,John,novel
+SAINT_RONAN'S_WELL_Q3232270,6,1823,6,Scott,Walter,"([], ['novel'])"
+THE_ENTAIL_noWikiID,6,1823,0,Galt,John,novel
+VALPERGA_noWikiID,6,1823,5,Shelley,Mary,
+OUR_VILLAGE_Q7111226,6,1824,0,Mitford,Mary Russell,collection of stories
+REDGAUNTLET_Q3422871,6,1824,1,Scott,Walter,"(['historical novel'], [])"
+THE_ADVENTURES_OF_HAJJI_BABA_noWikiID,6,1824,2,Morier,James,
+THE_PRIVATE_MEMOIRS_AND_CONFESSIONS_OF_A_JUSTIFIED_SINNER_Q2992437,6,1824,0,Hogg,James,"(['satirical fiction', 'Gothic fiction', 'philosophical fiction'], ['novel'])"
+THE_TALISMAN_(SCOTT_NOVEL)_Q952340,6,1825,3,Scott,Walter,"(['historical fiction'], ['novel'])"
+THE_LAST_MAN_noWikiID,6,1826,2,Shelley,Mary,novel
+VIVIAN_GREY_Q7937713,6,1826,4,Disreali,Benjamin,"([], ['novel'])"
+CHRONICLES_OF_THE_CANONGATE_Q17352486,6,1827,2,Scott,Walter,collection of stories
+THE_FAIR_MAID_OF_PERTH_Q3209885,6,1828,4,Scott,Walter,"(['historical novel'], [])"
+THE_MISFORTUNES_OF_ELPHIN_Q7751712,6,1829,0,Peacock,Thomas Love,"([], ['novel'])"
+GOING_TO_MAYNOOTH_noWikiID,6,1830,0,Carleton,William,collection of stories
+THE_KING'S_OWN_noWikiID,6,1830,3,Marryat,Frederick,
+THE_LOUGH_DERG_PILGRIM_noWikiID,6,1830,0,Carleton,William,
+CROTCHET_CASTLE_Q5188976,6,1831,2,Peacock,Thomas Love,"([], ['novel'])"
+THE_YOUNG_DUKE_Q45028402,6,1831,3,Disreali,Benjamin,"([], ['novel'])"
+COUNT_ROBERT_OF_PARIS_noWikiID,6,1832,2,Scott,Walter,"(['historical novel'], [])"
+EUGENE_ARAM_(NOVEL)_Q16385636,6,1832,5,Bulwer-Lytton,Edward,"(['historical fiction'], ['novel'])"
+SARTOR_RESARTUS_Q1134140,6,1834,1,Carlyle,Thomas,"(['comic novel'], [])"
+THE_LAST_DAYS_OF_POMPEII_Q1218985,6,1834,0,Bulwer-Lytton,Edward,"(['historical fiction', 'historical prose literature'], ['novel'])"
+SUSPIRIA_DE_PROFUNDIS_Q3978307,6,1845,2,De Quincey,Thomas,"(['novel'], ['novel'])"
+SKETCHES_BY_BOZ_Q2609480,5,1833,5,Dickens,Charles,collection of stories
+HELEN_noWikiID,5,1834,6,Edgeworth,Maria,novel
+ROOKWOOD_(NOVEL)_Q7366231,5,1834,5,Ainsworth,William Harrison,"(['Gothic fiction'], ['novel'])"
+MR_MIDSHIPMAN_EASY_Q1936382,5,1836,5,Marryat,Frederick,"(['adventure fiction', 'nautical fiction'], ['novel'])"
+THE_PICKWICK_PAPERS_Q460583,5,1836,10,Dickens,Charles,"(['satire', 'picaresque novel'], ['novel'])"
+THE_CONFESSIONS_OF_HARRY_LORREQUER_noWikiID,5,1837,3,Lever,Charles James,novel
+THE_MUDFOG_PAPERS_Q7752595,5,1837,1,Dickens,Charles,"([], ['short story'])"
+THE_VICAR_OF_WREXHILL_noWikiID,5,1837,7,Trollope,Frances,novel
+JORROCK'S_JAUNTS_AND_JOLLITIES_noWikiID,5,1838,1,Surtees,Robert,novel
+OLIVER_TWIST_Q164974,5,1838,11,Dickens,Charles,"([], ['novel'])"
+"CATHERINE,_A_STORY_noWikiID",5,1839,2,Thackeray,William Makepeace,novel
+CONFESSIONS_OF_A_THUG_(NOVEL)_Q5160036,5,1839,2,Taylor,Meadows ,"([], ['novel'])"
+DEERBROOK_noWikiID,5,1839,7,Martineau,Harriet,
+FARDOROUGHA_THE_MISER_noWikiID,5,1839,3,Carleton,William,novel
+HOLIDAY_HOUSE_noWikiID,5,1839,2,Sinclair,Catherine,children's book
+JACK_SHEPPARD_noWikiID,5,1839,2,Ainsworth,William Harrison,"([], ['novel'])"
+THE_WIDOW_BARNABY_noWikiID,5,1839,5,Trollope,Frances,novel
+THE_OLD_CURIOSITY_SHOP_Q2700616,5,1840,8,Dickens,Charles,"(['social criticism'], ['novel'])"
+THE_TOWER_OF_LONDON_(NOVEL)_Q2414713,5,1840,1,Ainsworth,William Harrison,"([], ['novel'])"
+MASTERMAN_READY_OR_THE_WRECK_OF_THE_PACIFIC_Q6785376,5,1841,4,Marryat,Frederick,"([], ['novel'])"
+NIGHT_AND_MORNING_noWikiID,5,1841,0,Bulwer-Lytton,Edward,novel
+THE_KING_OF_THE_GOLDEN_RIVER_Q14476439,5,1842,0,Ruskin,John,"(['fantasy'], ['novel', 'short story', 'novella'])"
+A_CHRISTMAS_CAROL_Q62879,5,1843,1,Dickens,Charles,"(['Christmas fiction', 'novella'], ['novella'])"
+CONINGSBY_Q5161083,5,1843,3,Disreali,Benjamin,"([], ['novel'])"
+THE_O'DONOGHUE_noWikiID,5,1843,8,Lever,Charles,novel
+MARTIN_CHUZZLEWIT_Q1903609,5,1844,11,Dickens,Charles,"(['social criticism'], ['novel'])"
+THE_CHIMES_Q3828573,5,1844,1,Dickens,Charles,"([], ['novella'])"
+THE_LUCK_OF_BARRY_LYNDON_Q2124771,5,1844,2,Thackeray,William Makepeace,"(['autobiographical novel', 'picaresque novel'], [])"
+THE_MYSTERIES_OF_LONDON_Q7752831,5,1844,0,Sims,George R. ,novel
+THE_SETTLERS_IN_CANADA_Q7763415,5,1844,1,Marryat,Frederick,"([], ['novel'])"
+COCK_AND_ANCHOR_noWikiID,5,1845,2,Sheridan Le Fanu,Joseph,novel
+SYBIL_Q3506752,5,1845,1,Disreali,Benjamin,novel
+THE_CRICKET_ON_THE_HEARTH_Q825220,5,1845,1,Dickens,Charles,"([], ['novella'])"
+VARNEY_THE_VAMPIRE_Q1987925,5,1845,6,Rymer/Prest,James Malcolm/Thomas Peckett,"(['vampire fiction', 'Gothic fiction'], ['novel'])"
+DOMBEY_AND_SON_Q963659,5,1846,8,Dickens,Charles,"(['social criticism'], ['novel'])"
+THE_BLACK_PROPHET_noWikiID,5,1846,5,Carleton,William,novel
+THE_STRING_OF_PEARLS_Q7767037,5,1846,11,Rymer,James Malcolm,"(['fiction'], [])"
+AGNES_GREY_Q517172,5,1847,2,Brontë,Anne,"(['novel'], ['novel'])"
+JANE_EYRE_Q182961,5,1847,7,Brontë,Charlotte,"(['education novel', 'autobiographical novel', 'romance novel', 'Gothic fiction'], ['novel'])"
+TANCRED_(NOVEL)_Q7682378,5,1847,1,Disreali,Benjamin,"([], ['novel'])"
+THE_CHILDREN_OF_THE_NEW_FOREST_Q7722508,5,1847,0,Marryat,Frederick,"([], ['novel'])"
+THE_EMIGRANTS_OF_AHADARRA_noWikiID,5,1847,0,Carleton,William,novel
+THE_MACDERMOTS_OF_BALLYCORAN_noWikiID,5,1847,1,Trollope,Anthony,novel
+VANITY_FAIR_(NOVEL)_Q612836,5,1847,5,Thackeray,William Makepeace,"(['satirical fiction'], ['novel'])"
+WUTHERING_HEIGHTS_Q202975,5,1847,3,Brontë,Emily,"(['Gothic fiction', 'Victorian literature', 'Gothic novel', 'Romantic novel'], ['novel'])"
+LOSS_AND_GAIN_Q3259809,5,1848,0,Newman,John Henry,"(['philosophical novel', 'campus novel'], [])"
+MARY_BARTON_Q2607078,5,1848,1,Gaskell,Elizabeth,"(['novel'], ['novel'])"
+THE_HAUNTED_MAN_AND_THE_GHOST'S_BARGAIN_Q3795070,5,1848,0,Dickens,Charles,"(['speculative/fantastic fiction novel'], [])"
+THE_KELLYS_AND_THE_O'KELLYS_Q7744082,5,1848,1,Trollope,Anthony,"([], ['novel'])"
+THE_LANCASHIRE_WITCHES_Q7745322,5,1848,0,Ainsworth,William Harrison,"([], ['novel'])"
+THE_TENANT_OF_WILDFELL_HALL_Q44701,5,1848,4,Brontë,Anne,"(['epistolary fiction'], ['novel'])"
+YEAST_noWikiID,5,1848,3,Kingsley,Charles,novel
+SHIRLEY_(NOVEL)_Q615175,5,1849,8,Brontë,Charlotte,"(['social novel'], ['novel'])"
+THE_CAXTONS_Q16385244,5,1849,2,Bulwer-Lytton,Edward,"([], ['novel'])"
+ALTON_LOCKE_Q4736895,5,1850,3,Kingsley,Charles,"([], ['novel'])"
+DAVID_COPPERFIELD_Q189811,5,1850,8,Dickens,Charles,"(['autobiographical novel', 'Bildungsroman'], ['novel'])"
+PENDENNIS_Q7162382,5,1850,3,Thackeray,William Makepeace,"(['novel'], ['novel'])"
+CRANFORD_(NOVEL)_Q265100,5,1851,1,Gaskell,Elizabeth,"([], ['novel'])"
+PETER_THE_WHALER_noWikiID,5,1851,3,Kingston,William Henry Giles,children's book
+THE_EVIL_GUEST_noWikiID,5,1851,0,Sheridan Le Fanu,Joseph,novel
+THE_MURDERED_COUSIN_noWikiID,5,1851,0,Sheridan Le Fanu,Joseph,
+BASIL_noWikiID,5,1852,3,Collins,Wilkie,novel
+BLEAK_HOUSE_Q883305,5,1852,9,Dickens,Charles,"([], ['novel'])"
+RUTH_Q80038,5,1853,7,Gaskell,Elizabeth,novel
+THE_HEIR_OF_REDCLYFFE_Q7739314,5,1853,5,Yonge,Charlotte,"(['romantic fiction'], ['novel'])"
+VILLETTE_(NOVEL)_Q2449570,5,1853,4,Brontë,Charlotte,"(['Bildungsroman', 'Victorian literature'], ['novel'])"
+NORTH_AND_SOUTH_(GASKELL_NOVEL)_Q1853142,5,1854,7,Gaskell,Elizabeth,"([], ['novel'])"
+THE_QUIET_HEART_noWikiID,5,1854,0,Oliphant,Margaret,novel
+CALLISTA_(NOVEL)_Q2934238,5,1855,2,Newman,John Henry,"(['short story'], ['novel'])"
+HALF_A_LIFE-TIME_AGO_noWikiID,5,1855,1,Gaskell,Elizabeth,short story
+THE_NEWCOMES_Q3522018,5,1855,5,Thackeray,William Makepeace,"([], ['novel'])"
+THE_ROSE_AND_THE_RING_Q7761552,5,1855,1,Thackeray,William Makepeace,"(['novel'], ['novel'])"
+THE_WARDEN_Q3818437,5,1855,1,Trollope,Anthony,"([], ['novel'])"
+WESTWARD_HO_noWikiID,5,1855,9,Kingsley,Charles,novel
+GRANNY'S_WONDERFUL_CHAIR_noWikiID,5,1856,0,Browne,Frances,children's book
+IT_IS_NEVER_TOO_LATE_TO_MEND_(NOVEL)_Q6091852,5,1856,5,Reade,Charles,"([], ['novel'])"
+THE_QUADROON_noWikiID,5,1856,3,Mayne Reid,Thomas,novel
+THE_YOUNG_FUR_TRADERS_noWikiID,5,1856,7,Ballantyne,R. M. ,novel
+THE_INTERPRETERS_noWikiID,5,1857,1,Whyte-Melville,George J. ,novel
+THE_PERILS_OF_CERTAIN_ENGLISH_PRISONERS_noWikiID,5,1857,1,Dickens,Charles,short stories
+THE_ROMANY_RYE_Q7761435,5,1857,1,Borrow,George,"([], ['novel'])"
+THE_VIRGINIANS_Q7772832,5,1857,2,Wister,Owen,"(['historical fiction'], ['novel'])"
+TOM_BROWN'S_SCHOOL_DAYS_Q7815084,5,1857,1,Hughes,Thomas,"(['school story', ""children's literature"", 'autobiographical fiction'], ['novel'])"
+CORAL_ISLAND_Q4232653,5,1858,2,Ballantyne,R. M. ,"(['adventure fiction', 'robinsonade'], ['novel'])"
+ERIC_OR_LITTLE_BY_LITTLE_Q5385958,5,1858,0,Farrar,Frederic,"([], ['novel'])"
+PHANTASTES_Q1616808,5,1858,0,MacDonald,George,"(['fantasy'], ['novel'])"
+THE_LIFTED_VEIL_(NOVELLA)_Q6763446,5,1859,0,Eliot,George,"([], ['novella'])"
+THE_ORDEAL_OF_RICHARD_FEVEREL_Q14476502,5,1859,1,Meredith,George,"(['philosophical fiction'], ['novel'])"
+THE_RECOLLECTIONS_OF_GEOFFREY_HAMLYN_Q121356927,5,1859,3,Kingsley,Henry,novel
+A_RIDE_ACROSS_PALESTINE_noWikiID,5,1861,0,Trollope,Anthony,short story
+THE_CLOISTER_AND_THE_HEARTH_Q7723455,5,1861,4,Reade,Charles,"(['historical fiction'], ['novel'])"
+THE_GORILLA_HUNTERS_Q17015740,5,1861,3,Ballantyne,R. M. ,"([], ['novel'])"
+A_SPORTSMAN'S_SKETCHES_noWikiID,5,1865,0,Trollope,Anthony,collection of stories
+THE_LIGHTHOUSE_noWikiID,5,1865,2,Ballantyne,R. M. ,children's book
+HEREWARD_THE_WAKE_(NOVEL)_Q5738318,5,1866,2,Kingsley,Charles,"([], ['novel'])"
+OUT_ON_THE_PAMPAS_noWikiID,5,1871,4,Henty,George Alfred,novel
+THE_BATTLE_OF_DORKING_Q7715857,5,1871,1,Powell,G. H.,"(['polemical lampoon', 'political fiction', 'science fiction'], ['novel'])"
+"MY_KALULU_PRINCE,_KING,_AND_SLAVE_noWikiID",5,1873,0,Stanley,Henry M.,narrative
+THE_THREE_MIDSHIPMEN_noWikiID,5,1873,2,Kingston,William Henry Giles,novel
+HARD_TIMES_(NOVEL)_Q1340493,3,1854,3,Dickens,Charles,"(['social novel', 'serialized fiction'], ['novel'])"
+HIDE_AND_SEEK_noWikiID,3,1854,5,Collins,Wilkie,novel
+LITTLE_DORRIT_Q565638,3,1855,11,Dickens,Charles,"([], ['novel'])"
+AFTER_DARK_noWikiID,3,1856,4,Collins,Wilkie,short stories
+JOHN_HALIFAX_GENTLEMAN_Q6237289,3,1856,9,Craik,Dinah,"([], ['novel'])"
+RECOLLECTIONS_OF_A_DETECTIVE_POLICE_OFFICER_noWikiID,3,1856,1,Waters,Thomas,
+BARCHESTER_TOWERS_Q4859885,3,1857,2,Trollope,Anthony,"([], ['novel'])"
+SCENES_OF_CLERICAL_LIFE_Q6544172,3,1857,7,Eliot,George,"(['short story'], [])"
+THE_DEAD_SECRET_Q16934313,3,1857,4,Collins,Wilkie,"([], ['novel'])"
+THE_PROFESSOR_(NOVEL)_Q762203,3,1857,0,Brontë,Charlotte,"([], ['novel'])"
+A_HOUSE_TO_LET_Q4657430,3,1858,1,MULTIPLE_AUTHORS,,"(['novel'], ['short story'])"
+DOCTOR_THORNE_noWikiID,3,1858,5,Trollope,Anthony,novel
+MY_LADY_LUDLOW_Q16387198,3,1858,2,Gaskell,Elizabeth,"([], ['novel', 'novella'])"
+ADAM_BEDE_Q2611046,3,1859,7,Eliot,George,"(['historical novel'], ['novel'])"
+A_TALE_OF_TWO_CITIES_Q308918,3,1859,3,Dickens,Charles,"(['historical fiction', 'social problem fiction'], ['novel'])"
+THE_HAUNTED_HOUSE_Q6073289,3,1859,0,Dickens,Charles,"(['novel'], ['short story'])"
+THE_KING_AND_QUEEN_OF_HEARTS_noWikiID,3,1859,5,Collins,Wilkie,short stories
+THE_WOMAN_IN_WHITE_(NOVEL)_Q1212672,3,1859,6,Collins,Wilkie,"(['epistolary novel', 'Gothic novel', 'sensation fiction', 'crime novel'], [])"
+CASTLE_RICHMOND_Q5050241,3,1860,5,Trollope,Anthony,"([], ['novel'])"
+THE_MILL_ON_THE_FLOSS_Q1215018,3,1860,5,Eliot,George,"(['psychological novel'], ['novel'])"
+THE_TRAIL_OF_THE_SERPENT_Q24971199,3,1860,0,Braddon,Mary Elizabeth,"([], ['novel'])"
+EAST_LYNNE_Q5328900,3,1861,8,Wood,Ellen,"(['sensation fiction'], ['novel'])"
+GREAT_EXPECTATIONS_Q219552,3,1861,5,Dickens,Charles,"(['black comedy', 'Bildungsroman'], ['novel'])"
+ORLEY_FARM_(NOVEL)_Q16962094,3,1861,13,Trollope,Anthony,"([], ['novel'])"
+SILAS_MARNER_Q638327,3,1861,2,Eliot,George,"(['novel of manners'], ['novel'])"
+THE_EXECUTOR_noWikiID,3,1861,0,Oliphant,Margaret,novel
+LADY_AUDLEY'S_SECRET_Q2738351,3,1862,6,Braddon,Mary Elizabeth,"(['sensation fiction'], [])"
+NO_NAME_(NOVEL)_Q7044605,3,1862,6,Collins,Wilkie,"(['mystery fiction', 'sensation fiction'], [])"
+ROMOLA_Q7363279,3,1862,1,Eliot,George,"(['historical novel'], ['novel'])"
+THE_CHANNINGS_(NOVEL)_Q7722115,3,1862,1,Wood,Ellen,"([], ['novel'])"
+THE_NOTTING_HILL_MYSTERY_Q7754437,3,1862,0,Felix,Charles,"(['mystery fiction', 'sensation fiction'], [])"
+THE_SMALL_HOUSE_AT_ALLINGTON_Q7764868,3,1862,4,Trollope,Anthony,"([], ['novel'])"
+AURORA_FLOYD_Q4822530,3,1863,1,Braddon,Mary Elizabeth,"([], ['novel'])"
+A_DARK_NIGHT'S_WORK_Q16385401,3,1863,0,Elizabeth,Gaskell,"([], ['novel', 'novella'])"
+DAVID_ELGINBROD_Q5233331,3,1863,6,MacDonald,George,"([], ['novel'])"
+HARD_CASH_(NOVEL)_Q30314349,3,1863,5,Reade,Charles,"(['sensation fiction'], ['novel'])"
+SALEM_CHAPEL_noWikiID,3,1863,2,Oliphant,Margaret,
+SYLVIAS_LOVERS_Q14566477,3,1863,3,Gaskell,Elizabeth,"([], ['novel'])"
+THE_DOCTOR'S_WIFE_(MOORE_NOVEL)_Q7730467,3,1863,2,Braddon,Mary Elizabeth,"([], ['novel'])"
+THE_HOUSE_BY_THE_CHURCHYARD_Q4165605,3,1863,0,Sheridan Le Fanu,Joseph,"([], ['novel'])"
+THE_SHADOW_OF_ASHLYDYAT_noWikiID,3,1863,9,Wood,Ellen,novel
+THE_WATER-BABIES_A_FAIRY_TALE_FOR_A_LAND_BABY_Q14914646,3,1863,5,Kingsley,Charles,"([""children's novel"", 'fantasy'], ['novel'])"
+ADELA_CATHCART_noWikiID,3,1864,1,MacDonald,George,
+ARMADALE_Q4792516,3,1864,5,Collins,Wilkie,novel
+BROKEN_TO_HARNESS_noWikiID,3,1864,3,Yates,Edmund,prose ficiton
+COUSIN_PHILLIS_noWikiID,3,1864,0,Gaskell,Elizabeth,novel
+HENRY_DUNBAR_noWikiID,3,1864,3,Braddon,Mary Elizabeth,novel
+OUR_MUTUAL_FRIEND_Q1557935,3,1864,5,Dickens,Charles,"([], ['novel'])"
+THE_LIGHT_PRINCESS_noWikiID,3,1864,0,MacDonald,George,children's book
+THE_PHANTOM_COACH_noWikiID,3,1864,1,Edwards,Amelia B.,
+UNCLE_SILAS_Q3835925,3,1864,3,Sheridan Le Fanu,Joseph,"(['Gothic novel', 'thriller novel'], [])"
+WIVES_AND_DAUGHTERS_Q2453239,3,1864,6,Gaskell,Elizabeth,"([], ['novel'])"
+ALEC_FORBES_OF_HOWGLEN_noWikiID,3,1865,1,MacDonald,George,
+ALICE'S_ADVENTURES_IN_WONDERLAND_Q92640,3,1865,2,Carroll,Lewis,"([""children's novel"", 'fairy tale', 'literary nonsense'], ['novel'])"
+A_SON_OF_THE_SOIL_Q106040512,3,1865,1,Oliphant,Margaret,"([], ['novel'])"
+THE_CLEVER_WOMAN_OF_THE_FAMILY_noWikiID,3,1865,2,Yonge,Charlotte,novel
+ST_MARTIN'S_EVE_noWikiID,3,1866,6,Wood,Ellen,novel
+THE_FROZEN_DEEP_Q7735382,3,1866,0,Collins,Wilkie,novel
+THE_SIGNAL-MAN_Q1002362,3,1866,0,Dickens,Charles,"([], ['short story'])"
+A_HOLIDAY_ROMANCE_noWikiID,3,1867,0,Dickens,Charles,children's book
+COMETH_UP_AS_A_FLOWER_Q19571321,3,1867,4,Broughton,Rhoda,"([], ['novel'])"
+JESSICA'S_FIRST_PRAYER_noWikiID,3,1867,0,Stretton,Hesba,children's book
+NO_THOROUGHFARE_Q7045074,3,1867,2,Dickens/Collins,Charles/Wilkie,"(['novel'], ['novel'])"
+THE_TENANTS_OF_MALORY_noWikiID,3,1867,2,Sheridan Le Fanu,Joseph,novel
+ROBERT_FALCONER_noWikiID,3,1868,3,MacDonald,George,novel
+LORNA_DOONE_Q3400981,3,1869,4,Blackmore,R. D.,"(['romantic fiction'], ['novel'])"
+MOPSA_THE_FAIRY_noWikiID,3,1869,5,Inglow,Jean,story
+FOR_THE_TERM_OF_HIS_NATURAL_LIFE_noWikiID,3,1870,2,Clarke,Marcus,"(['adventure novel'], [])"
+MADAM_HOW_AND_LADY_WHY_noWikiID,3,1870,2,Kingsley,Charles,children's book
+THE_MYSTERY_OF_EDWIN_DROOD_Q1168105,3,1870,2,Dickens,Charles,"(['Gothic novel', 'crime novel'], [])"
+AT_THE_BACK_OF_THE_NORTH_WIND_Q1619593,3,1871,5,MacDonald,George,"(['fantasy', ""children's fiction""], ['novel'])"
+THROUGH_THE_LOOKING-GLASS_Q220331,3,1871,3,Carroll,Lewis,"(['fantasy'], ['novel'])"
+CARMILLA_Q1043792,3,1872,0,Sheridan Le Fanu,Joseph,"(['fantasy', 'lesbian literature', 'vampire fiction', 'Gothic fiction'], ['novella', 'novel'])"
+THE_PRINCESS_AND_THE_GOBLIN_Q466505,3,1872,0,MacDonald,George,"(['fantasy', ""children's fiction""], ['novel'])"
+UNDER_THE_GREENWOOD_TREE_Q2251594,3,1872,0,Hardy,Thomas,"([], ['novel'])"
+THE_ADVENTURES_OF_A_BROWNIE_noWikiID,3,1874,1,Craik,Dinah,children's book
+THE_LITTLE_LAME_PRINCE_AND_HIS_TRAVELLING_CLOAK_Q7747642,3,1875,2,Craik,Dinah,"([], ['novel'])"
+CARROTS_noWikiID,3,1876,0,Molesworth,Mary,children's book
+BLACK_BEAUTY_Q880092,3,1877,2,Sewell,Anna,"(['young adult literature'], ['novel'])"
+THE_HAPPY_PRINCE_AND_OTHER_TALES_Q797466,3,1888,1,Wilde,Oscar,children's book
+FELIX_HOLT_THE_RADICAL_Q5442230,1,1866,3,Eliot,George,"(['social novel'], ['novel'])"
+THE_MOONSTONE_Q2362563,1,1868,3,Collins,Wilkie,"(['epistolary novel', 'fantasy', 'crime fiction'], ['novel'])"
+HE_KNEW_HE_WAS_RIGHT_noWikiID,1,1869,10,Trollope,Anthony,novel
+MAN_AND_WIFE_(NOVEL)_Q16386863,1,1870,5,Collins,Wilkie,"([], ['novel'])"
+DESPERATE_REMEDIES_Q2846293,1,1871,5,Hardy,Thomas,"([], ['novel'])"
+MIDDLEMARCH_Q313129,1,1871,1,Eliot,George,"(['realist novel'], ['novel'])"
+THE_EUSTACE_DIAMONDS_Q7732627,1,1871,9,Trollope,Anthony,"([], ['novel'])"
+VRIL_Q510699,1,1871,4,Bulwer-Lytton,Edward,"(['social science fiction', 'lost world fiction', 'speculative/fantastic fiction', 'utopian novel', 'fantasy', 'dystopian fiction'], ['novel'])"
+EREWHON_Q1350048,1,1872,3,Butler,Samuel,"(['science fiction', 'fantasy', 'satirical fiction', 'utopian fiction', 'lost world fiction'], ['novel'])"
+IN_A_GLASS_DARKLY_Q6011356,1,1872,3,Sheridan Le Fanu,Joseph,"(['mystery fiction', 'Gothic literature', 'horror fiction'], ['short story collection'])"
+LEVER'S_LORD_KILGOBBIN_noWikiID,1,1872,3,Lever,Charles,novel
+A_PAIR_OF_BLUE_EYES_Q2931240,1,1873,4,Hardy,Thomas,"([], ['novel'])"
+THE_NEW_MAGDALEN_noWikiID,1,1873,0,Collins,Wilkie,novel
+WILLING_TO_DIE_noWikiID,1,1873,3,Sheridan Le Fanu,Joseph,novel
+FAR_FROM_THE_MADDING_CROWD_Q5642996,1,1874,2,Hardy,Thomas,"([], ['novel'])"
+PHINEAS_REDUX_Q7186370,1,1874,5,Trollope,Anthony,"([], ['novel'])"
+THE_LAW_AND_THE_LADY_(NOVEL)_Q3480742,1,1875,2,Collins,Wilkie,"(['crime novel'], [])"
+THE_WAY_WE_LIVE_NOW_Q7773866,1,1875,7,Trollope,Anthony,"(['satire'], ['novel'])"
+DANIEL_DERONDA_Q552238,1,1876,6,Eliot,George,"(['Bildungsroman'], ['novel'])"
+THE_AMERICAN_Q3080503,1,1876,6,James,Henry,"(['novel'], ['novel'])"
+THE_PRIME_MINISTER_noWikiID,1,1876,6,Trollope,Anthony,novel
+RECORDS_OF_A_GIRLHOOD_noWikiID,1,1878,5,Kemble,Frances Ann,novel
+THE_RETURN_OF_THE_NATIVE_Q141568,1,1878,7,Hardy,Thomas,"([], ['novel'])"
+A_LADY'S_LIFE_IN_THE_ROCKY_MOUNTAINS_noWikiID,1,1879,1,Bird,Isabella L.,travel novel
+IMPRESSIONS_OF_THEOPHRASTUS_SUCH_Q6007633,1,1879,1,Eliot,George,"([], ['novella'])"
+KNOCKNAGOW_noWikiID,1,1879,3,Kickham,Charles,novel
+THE_DUKE'S_CHILDREN_Q7731161,1,1879,8,Trollope,Anthony,"([], ['novel'])"
+THE_EGOIST_(NOVEL)_Q7731638,1,1879,3,Meredith,George,"([], ['novel'])"
+THE_FALLEN_LEAVES_(BOOK)_Q85807134,1,1879,4,Collins,Wilkie,novel
+ACROSS_THE_ZODIAC_Q4676516,1,1880,3,Greg,Percy,"(['science fiction'], ['novel'])"
+A_LAODICEAN_Q2105252,1,1880,2,Hardy,Thomas,"([], ['novel'])"
+JEZEBEL'S_DAUGHTER_noWikiID,1,1880,3,Collins,Wilkie,novel
+SON_OF_MARS_noWikiID,1,1880,0,Griffith,Arthur,novel
+SUNRISE_noWikiID,1,1880,6,Black,William,novel
+THE_AUTOBIOGRAPHY_OF_MARK_RUTHERFORD_noWikiID,1,1881,1,Rutherford,Mark,fictionalised autobiography
+THE_PORTRAIT_OF_A_LADY_Q861017,1,1881,10,James,Henry,"([], ['novel'])"
+ALL_SORTS_AND_CONDITIONS_OF_MEN_noWikiID,1,1882,6,Besant,Walter,novel
+HEART_AND_SCIENCE_noWikiID,1,1882,1,Collins,Wilkie,novel
+NEW_ARABIAN_NIGHTS_noWikiID,1,1882,4,Stevenson,Robert Louis,collection of stories
+THE_FIXED_PERIOD_Q7734312,1,1882,0,Trollope,Anthony,"(['futuristic fiction'], ['novel'])"
+THE_POINT_OF_VIEW_noWikiID,1,1882,0,James,Henry,novel
+TWO_ON_A_TOWER_Q7859431,1,1882,0,Hardy,Thomas,"([], ['novel'])"
+THE_LANDLEAGUERS_noWikiID,1,1883,5,Trollope,Anthony,novel
+THE_STORY_OF_MY_HEART_Q7766776,1,1883,2,Jefferies,Richard,"(['autobiography'], ['novel'])"
+FLATLAND_noWikiID,1,1884,0,Abbott,Edwin Abbott,"(['science fiction', 'mathematical fiction', 'satirical fiction'], ['novella'])"
+PHILISTIA_noWikiID,1,1884,1,Allen,Grant,novel
+THE_BODY-SNATCHER_noWikiID,1,1884,0,Stevenson,Robert Louis,
+THE_SILVERADO_SQUATTERS_noWikiID,1,1884,3,Stevenson,Robert Louis,collection of stories
+"AFTER_LONDON;_OR,_WILD_ENGLAND_noWikiID",1,1885,1,Jefferies,Richard,novel
+MARIUS_THE_EPICUREAN_Q5477441,1,1885,2,Pater,Walter,"(['philosophical fiction', 'historical fiction'], ['novel'])"
+THE_DYNAMITER_noWikiID,1,1885,2,Stevenson/Stevenson,Robert Louis/Fanny van de Grift,collection of stories
+THE_TITHE_PROCTOR_noWikiID,1,1885,0,Carleton,William,novel
+DR_JEKYLL_AND_MR_HYDE_Q217352,1,1886,1,Stevenson,Robert Louis,"(['sensation fiction', 'Gothic fiction', 'science fiction', 'crime fiction'], ['novella', 'novel'])"
+THE_MYSTERY_OF_A_HANSOM_CAB_noWikiID,1,1886,2,Hume,Fergus,story
+A_STUDY_IN_SCARLET_Q223131,1,1887,0,Doyle,Arthur Conan,"(['detective fiction', 'mystery fiction', 'crime fiction'], ['novel'])"
+IMAGINARY_PORTRAITS_noWikiID,1,1887,0,Pater,Walter,short stories
+THE_REVOLUTION_IN_TANNER'S_LANE_noWikiID,1,1887,2,Rutherfordd,Mark,novel
+THE_DIARY_OF_A_NOBODY_Q864150,1,1888,0,Grossmith/Grossmith,George/Weedon,"(['epistolary novel', 'comic novel'], [])"
+HESTER_noWikiID,9,1883,18,Oliphant,Margaret,
+DIANA_OF_THE_CROSSWAYS_Q5271362,9,1884,2,Meredith,George,"([], ['novel'])"
+THE_MUMMER'S_WIFE_Q42186018,9,1884,11,Moore,George,"([], ['novel'])"
+THE_UNCLASSED_Q7771311,9,1884,6,Gissing,George,"([], ['novel'])"
+LITTLE_LORD_FAUNTLEROY_Q387480,9,1885,0,Burnett,Frances Hodgson,"([""children's novel""], [])"
+A_DRAMA_IN_MUSLIN_noWikiID,9,1886,4,Moore,George,
+A_ROMANCE_OF_TWO_WORLDS_Q4659270,9,1886,7,Corelli,Marie,"([], ['novel'])"
+A_WORLD_OF_GIRLS_noWikiID,9,1886,3,Meade,L.T.,story
+DEMOS_noWikiID,9,1886,8,Gissing,George,novel
+THE_MAYOR_OF_CASTERBRIDGE_Q2343169,9,1886,3,Hardy,Thomas,"([], ['novel'])"
+THE_PRINCESS_CASAMASSIMA_Q3211932,9,1886,8,James,Henry,"(['novel'], ['novel'])"
+THE_WOODLANDERS_Q2254480,9,1886,7,Hardy,Thomas,"([], ['novel'])"
+A_CRYSTAL_AGE_Q4656205,9,1887,0,Hudson,W. H.,"([], ['novel'])"
+A_MERE_ACCIDENT_noWikiID,9,1887,4,Moore,George,novel
+ESTHER_noWikiID,9,1887,5,Carey,Rosa Nouchette,novel
+SHE_A_HISTORY_OF_ADVENTURE_Q640513,9,1887,2,Haggard,H. Rider,"(['lost world fiction', 'adventure fiction', 'Gothic fiction', 'fantasy'], ['novel'])"
+THE_CANTERVILLE_GHOST_Q288020,9,1887,2,Wilde,Oscar,"(['historical novel'], ['short story'])"
+THYRZA_noWikiID,9,1887,5,Gissing,George,novel
+CONFESSIONS_OF_A_YOUNG_MAN_Q5160039,9,1888,3,Moore,George,memoir
+ROBERT_ELSMERE_Q7344052,9,1888,11,Ward,Mary Augusta,"([], ['novel'])"
+THE_ASPERN_PAPERS_Q2362409,9,1888,2,James,Henry,"([], ['novel', 'novella'])"
+THE_ROMANCE_OF_A_SHOP_Q17019147,9,1888,1,Levy,Amy,"([], ['novel'])"
+AN_IRISH_COUSIN_noWikiID,9,1889,3,Sommerville/Ross,Edith/Martin,
+BLIND_LOVE_noWikiID,9,1889,2,Collins,Wilkie,novel
+SYLVIE_AND_BRUNO_Q1632505,9,1889,1,Carroll,Lewis,"(['fantasy'], ['novel'])"
+THE_CROWN_OF_SUCCESS_noWikiID,9,1889,0,Tucker,Charlotte Maria,children's book
+THE_NETHER_WORLD_Q7753436,9,1889,5,Gissing,George,"([], ['novel'])"
+THE_PORTRAIT_OF_MR._W._H._noWikiID,9,1889,0,Wilde,Oscar,"([], ['poem', 'novella'])"
+BORN_IN_EXILE_Q4945890,9,1890,2,Gissing,George,novel
+HAUNTINGS_noWikiID,9,1890,3,Lee,Vernon,collection of stories
+NEWS_FROM_NOWHERE_Q7019506,9,1890,0,Morris,William,"(['social science fiction', 'futuristic novel', 'political novel', 'utopian novel', 'time-travel fiction'], ['novel'])"
+THE_PICTURE_OF_DORIAN_GRAY_Q82464,9,1890,1,Wilde,Oscar,"(['Gothic novel'], [])"
+ZOE_noWikiID,9,1890,1,Whitaker,Evelyn,novel
+NEW_GRUB_STREET_noWikiID,9,1891,7,Gissing,George,novel
+TESS_OF_THE_D'URBERVILLES_Q649409,9,1891,8,Hardy,Thomas,"(['tragedy'], ['novel'])"
+CHILDREN_OF_THE_GHETTO_noWikiID,9,1892,3,Zangwill,Israel,novel
+DAUGHTERS_OF_MEN_noWikiID,9,1892,3,Lynch,Hannah,novel
+SING_A_SONG_OF_SIXPENCE_noWikiID,9,1892,0,Holdsworth,Mary,children's book
+THE_ADVENTURES_OF_SHERLOCK_HOLMES_Q392147,9,1892,9,Doyle,Arthur Conan,"(['detective fiction'], ['short story collection'])"
+THE_WELL-BELOVED_Q2906193,9,1892,2,Hardy,Thomas,"([], ['novel'])"
+GHETTO_TRAGEDIES_noWikiID,9,1893,4,Zangwill,Israel,collection of stories
+"THE_EXPERIENCES_OF_LOVEDAY_BROOKE,_LADY_DETECTIVE_noWikiID",9,1893,3,Pirkis,Catherine Louisa,
+THE_HEAVENLY_TWINS_noWikiID,9,1893,20,Grand,Sarah,novel
+THE_ODD_WOMEN_Q7754692,9,1893,10,Gissing,George,"([], ['novel'])"
+ESTHER_WATERS_Q5401319,9,1894,5,Moore,George,"([], ['novel'])"
+IN_THE_YEAR_OF_JUBILEE_Q19572195,9,1894,3,Gissing,George,"([], ['novel'])"
+JUDE_THE_OBSCURE_Q1248773,9,1894,9,Hardy,Thomas,"([], ['novel'])"
+LIFE'S_LITTLE_IRONIES_noWikiID,9,1894,3,Hardy,Thomas,short stories
+SEVEN_LITTLE_AUSTRALIANS_Q7457323,9,1894,1,Turner,Ethel,"([""children's novel""], [])"
+THE_GREAT_GOD_PAN_Q1394704,9,1894,0,Machen,Arthur,"(['horror novel'], ['novella'])"
+THE_GREEN_CARNATION_Q7738140,9,1894,0,Hichens,Robert,"(['LGBT-related literature'], ['novel'])"
+THE_PARASITE_Q5295669,9,1894,0,Doyle,Arthur Conan,"(['fantasy'], ['short story'])"
+THE_REAL_CHARLOTTE_noWikiID,9,1894,1,Sommerville/Ross,Edith/Martin,novel
+THE_STORY_OF_A_MODERN_WOMAN_Q7766819,9,1894,3,Dixson,Ella Hepworth,"([], ['novel'])"
+TRILBY_(NOVEL)_Q1691967,9,1894,1,Maurier,George du,"(['Gothic fiction'], ['novel'])"
+CELIBATES_noWikiID,9,1895,1,Moore,George,novel
+THE_ALTAR_OF_THE_DEAD_Q7713242,9,1895,0,James,Henry,"([], ['short story'])"
+THE_BRITISH_BARBARIANS_noWikiID,9,1895,0,Allen,Grant,novel
+THE_CARVED_LIONS_Q7721468,9,1895,0,Molesworth,Mary Louisa,"([], ['novel'])"
+THE_GOLDEN_AGE_noWikiID,9,1895,0,Grahame,Kenneth,collection of stories
+THE_SORROWS_OF_SATAN_Q13424700,9,1895,1,Corelli,Marie,"([], ['novel'])"
+THE_TIME_MACHINE_Q627333,9,1895,3,Wells,H. G.,"(['time-travel fiction', 'romantic fiction', 'dystopian fiction', 'science fiction', 'post-apocalyptic fiction'], ['novella'])"
+PLATTNER_STORY_noWikiID,9,1896,9,Wells,H. G. ,"([], ['short story'])"
+THE_FIGURE_IN_THE_CARPET_Q3224800,9,1896,1,James,Henry,"(['short story'], [])"
+DRACULA_Q41542,9,1897,6,Stoker,Bram,"(['epistolary novel', 'invasion literature', 'Gothic fiction', 'vampire fiction', 'horror fiction', 'Romanticism'], ['novel'])"
+THE_BEETLE_(NOVEL)_Q7716299,9,1897,3,Marsh,Richard,"(['fantasy'], ['novel'])"
+THE_INVISIBLE_MAN_Q1539509,9,1897,2,Wells,H. G. ,"(['science fiction'], ['novel'])"
+THE_SPOILS_OF_POYNTON_Q3809486,9,1897,3,James,Henry,"(['novel'], ['novel'])"
+THE_WHIRLPOOL_noWikiID,9,1897,3,Gissing,George,novel
+WHAT_MAISIE_KNEW_Q2943614,9,1897,3,James,Henry,"(['novel'], ['novel'])"
+DREAMERS_OF_THE_GHETTO_noWikiID,9,1898,1,Zangwill,Israel,novel
+THE_MARTIAN_noWikiID,9,1898,0,Maurier,George du,novel
+THE_TURN_OF_THE_SCREW_Q625923,9,1898,0,James,Henry,"(['fantasy', 'Gothic fiction', 'ghost story', 'horror fiction'], ['novella'])"
+THE_MAN_WHO_COULD_WORK_MIRACLES_(SHORT_STORY)_Q7749926,9,1899,1,Wells,H. G. ,"([], ['short story'])"
+THE_SLEEPER_AWAKES_Q650949,9,1899,0,,,novel
+A_BELEAGUERED_CITY_noWikiID,9,1900,0,Oliphant,Margaret,novel
+MY_NEW_CURATE_noWikiID,9,1900,3,Sheehan,P. A. ,
+EREWHON_REVISITED_Q5385740,9,1901,1,Butler,Samuel,"([], ['novel'])"
+THE_HOUND_OF_THE_BASKERVILLES_Q45192,9,1901,0,Doyle,Arthur Conan,"(['detective fiction', 'crime fiction', 'mystery fiction'], ['novel'])"
+THE_PRIVATE_PAPERS_OF_HENRY_RYECROFT_Q17027661,9,1903,3,Gissing,George,novel
+DE_PROFUNDIS_(LETTER)_Q1249459,9,1905,0,Wilde,Oscar,"(['epistle'], [])"
+THE_HILL_OF_DREAMS_Q1394147,9,1907,1,Machen,Arthur,"(['autobiographical novel'], [])"
+SIR_GIBBIE_noWikiID,2,1879,4,MacDonald,George,novel
+THE_PURCELL_PAPERS_Q7758781,2,1880,6,Sheridan Le Fanu,Joseph,collection of short stories
+THE_YOUNG_BUGLERS_noWikiID,2,1880,3,Henty,George Alfred, novel
+UNKNOWN_TO_HISTORY_noWikiID,2,1882,0,Yonge,Charlotte,novel
+TREASURE_ISLAND_Q185118,2,1883,3,Stevenson,Robert Louis,"(['coming-of-age fiction', 'nautical fiction', 'adventure fiction', 'pirate fiction'], ['novel'])"
+KING_SOLOMON'S_MINES_Q1137494,2,1885,7,Haggard,H. Rider,"(['adventure novel', 'lost world fiction'], ['novel'])"
+THE_SHADOW_OF_A_CRIME_1885_noWikiID,2,1885,7,Caine,Hall,novel
+KIDNAPPED_(NOVEL)_Q2349094,2,1886,6,Stevenson,Robert Louis,"(['adventure novel', 'historical novel', 'fiction', ""children's literature""], ['novel'])"
+ALLAN_QUATERMAIN_(NOVEL)_Q4062545,2,1887,7,Haggard,H. Rider,"(['adventure novel'], [])"
+AULD_LICHT_IDYLLS_noWikiID,2,1888,3,Barrie,J. M. ,collection of stories
+A_DREAM_OF_JOHN_BALL_noWikiID,2,1888,2,Morris,William,"([], ['novel'])"
+NOUGHTS_&_CROSSES_noWikiID,2,1888,4,Quiller-Couch,Arthur Thomas,short stories
+PLAIN_TALES_FROM_THE_HILLS_Q3484772,2,1888,6,Kipling,Rudyard,collection of stories
+THE_BLACK_ARROW_noWikiID,2,1888,4,Stevenson,Robert Louis,children's book
+THE_MAN_WHO_WOULD_BE_KING_Q1129936,2,1888,1,Kipling,Rudyard,"(['adventure novel'], ['novella'])"
+A_WINDOW_IN_THRUMS_noWikiID,2,1889,2,Barrie,J. M. ,novel
+MICAH_CLARKE_Q3050442,2,1889,5,Doyle,Arthur Conan,"(['historical novel'], [])"
+SOME_EXPERIENCES_OF_AN_IRISH_R.M._noWikiID,2,1889,3,Sommerville/Ross,Edith/Martin,
+THE_MASTER_OF_BALLANTRAE_Q2615930,2,1889,3,Stevenson,Robert Louis,"(['historical fiction', 'adventure fiction'], ['novel'])"
+THE_TRUMPET_noWikiID,2,1889,9,Mitford,Bertram,novel
+AT_THE_END_OF_THE_PASSAGE_noWikiID,2,1890,0,Kipling,Rudyard,
+THE_GREAT_TABOO_noWikiID,2,1890,1,Allen,Grant,novel
+THE_LITTLE_MINISTER_noWikiID,2,1891,5,Barrie,J. M. ,novel
+THE_WHITE_COMPANY_noWikiID,2,1891,5,Doyle,Arthur Conan,novel
+THE_BEACH_OF_FALESA_Q7715970,2,1892,5,Stevenson,Robert Louis,"(['short story'], ['short story'])"
+THE_WRECKER_Q2753955,2,1892,3,Stevenson/Osbourne,Robert Louis/Lloyd,novel
+CATRIONA_noWikiID,2,1893,2,Stevenson,Robert Louis,novel
+PRINCE_RICARDO_OF_PANTOUFLIA_noWikiID,2,1893,1,Lang,Andrew,children's book
+RUJUB_THE_JUGGLER_noWikiID,2,1893,4,Henty,George Alfred,children's book
+THE_FIDDLER_OF_THE_REELS_Q2288667,2,1893,1,Hardy,Thomas,"([], ['short story'])"
+TALES_OF_MEAN_STREETS_noWikiID,2,1894,4,Morrison,Arthur,novel
+THE_COMING_OF_CUCULAIN_noWikiID,2,1894,1,O'Grady,Standish,novel
+THE_EBB-TIDE_Q4674957,2,1894,6,Stevenson/Osbourne,Robert Louis/Lloyd,"(['adventure fiction'], ['novel'])"
+THE_GREAT_WAR_IN_ENGLAND_IN_1897_Q7737983,2,1894,0,Le Queux,William,"([], ['novel'])"
+THE_JUNGLE_BOOK_Q189509,2,1894,3,Kipling,Rudyard,"(['didactic literature', 'narration'], [])"
+THE_MANXMAN_noWikiID,2,1894,5,Caine,Hall,novel
+ALMAYER'S_FOLLY_Q2404359,2,1895,1,Conrad,Joseph,"([], ['novel'])"
+LILITH_noWikiID,2,1895,7,MacDonald,George,novel
+SENTIMENTAL_TOMMY_noWikiID,2,1895,4,Barrie,J. M. ,novel
+THE_DAYS_OF_AULD_LANGSYNE_noWikiID,2,1895,0,MacLaren,Ian,collection of stories
+THE_SECOND_JUNGLE_BOOK_Q1101819,2,1895,2,Kipling,Rudyard,"([""children's novel""], [])"
+AN_OUTCAST_OF_THE_ISLANDS_Q1090444,2,1896,4,Conrad,Joseph,"(['novel'], ['novel'])"
+A_CHILD_OF_THE_JAGO_Q4655860,2,1896,0,Morrison,Arthur,"([], ['novel'])"
+CLEG_KELLY_noWikiID,2,1896,1,Crockett,S. R. ,novel
+ON_THE_FACE_OF_THE_WATERS_Q59151630,2,1896,5,Steel,Flora Annie,"([], ['novel'])"
+THE_ISLAND_OF_DOCTOR_MOREAU_Q718268,2,1896,4,Wells,H. G. ,"(['science fiction'], ['novel'])"
+THE_WELL_AT_THE_WORLD'S_END_Q2384134,2,1896,4,Morris,William,"(['fantasy', 'high fantasy'], ['novel'])"
+WEIR_OF_HERMISTON_Q1213386,2,1896,2,Stevenson,Robert Louis,novel
+CAPTAINS_COURAGEOUS_Q1035138,2,1897,1,Kipling,Charles,"(['novel'], ['novel'])"
+ST_IVES_Q4675044,2,1897,1,Stevenson,Robert Louis,novel
+THE_NIGGER_OF_THE_NARCISSUS_Q478537,2,1897,1,Conrad,Joseph,"([], ['novel', 'novella'])"
+THE_SECRET_ROSE_noWikiID,2,1897,2,Yeats,William Butler,narrative
+JOHN_BURNET_OF_BARNS_noWikiID,2,1898,4,Buchan,John,novel
+TALES_OF_UNREST_noWikiID,2,1898,6,Conrad,Joseph,short stories
+WILD_ANIMALS_I_HAVE_KNOWN_Q8000500,2,1898,1,Seton,Ernest Thompson,collection of children's stories
+A_STORY_OF_THE_STONE_AGE_Q4659835,2,1899,5,Wells,H. G.,"(['prehistoric fiction'], ['short story'])"
+HEART_OF_DARKNESS_Q129778,2,1899,3,Conrad,Joseph,"(['fiction literature', 'serialized fiction'], ['novella'])"
+STALKY_&_CO._Q4439259,2,1899,2,Kipling,Rudyard,"(['novel'], ['novel'])"
+LORD_JIM_Q727408,2,1900,12,Conrad,Joseph,"(['psychological novel'], [])"
+THE_SEAFARER_noWikiID,2,1900,2,Bloundelle-Burton,John,novel
+THE_STICKIT_MINISTER_noWikiID,2,1900,1,Crockett,Samuel Rutherford,short stories
+AMY_FOSTER_Q4749187,2,1901,0,Conrad,Joseph,"(['short story'], ['short story'])"
+KIM_(NOVEL)_Q589868,2,1901,0,Kipling,Rudyard,"(['espionage novel'], [])"
+THE_FIRST_MEN_IN_THE_MOON_Q1218232,2,1901,6,Wells,H. G.,"(['romantic fiction', 'science fiction'], ['novel'])"
+THE_HOUSE_WITH_THE_GREEN_SHUTTERS_Q7740720,2,1901,1,Douglas,George,"([], ['novel'])"
+THE_NEW_ACCELERATOR_Q7753474,2,1901,1,Wells,H. G.,"([], ['short story'])"
+JUST_SO_STORIES_Q1247723,2,1902,2,Kipling,Rudyard,children's book
+MAZEPPA_noWikiID,2,1902,0,Whishaw,Frederick,novel
+THE_LAND_IRONCLADS_Q7745355,2,1903,1,Wells,H. G.,"([], ['short story'])"
+THE_RIDDLE_OF_THE_SANDS_Q1170204,2,1903,5,Childers,Erskine,"(['adventure novel', 'espionage novel'], [])"
+TWO_LITTLE_SAVAGES_noWikiID,2,1903,1,Seton,Ernest Thompson,story
+TYPHOON_Q1329329,2,1903,2,Conrad,Joseph,novella
+LOVE_AMONG_THE_RUINS_noWikiID,2,1904,3,Deeping,Warwick,novel
+NOSTROMO_Q430248,2,1904,3,Conrad,Joseph,"(['historical fiction'], ['novel'])"
+STORIES_OF_RED_HANRAHAN_noWikiID,2,1904,0,Yeats,William Butler,collection of stories
+THE_COUNTRY_OF_THE_BLIND_Q823691,2,1904,0,Wells,H. G.,"(['short story', 'science fiction'], ['short story'])"
+THE_FOOD_OF_THE_GODS_AND_HOW_IT_CAME_TO_EARTH_Q1215802,2,1904,6,Wells,H. G. ,"(['science fiction', 'romantic fiction'], ['novel'])"
+AYESHA_(NOVEL)_Q2604590,2,1905,1,Haggard,H. Rider,"(['adventure novel', 'lost world fiction', 'Gothic novel'], [])"
+THE_HILL_noWikiID,2,1905,1,Vachell,Horace Annesley,children's book
+WITH_THE_NIGHT_MAIL_noWikiID,2,1905,0,Kipling,Rudyard,novella
+PUCK_OF_POOK'S_HILL_Q4342308,2,1906,3,Kipling,Rudyard,collection of stories
+SIR_NIGEL_Q1963997,2,1906,1,Doyle,Arthur Conan,novel
+THE_MIRROR_OF_THE_SEA_noWikiID,2,1906,1,Conrad,Joseph,narrative
+TIME_AND_THE_GODS_Q7805268,2,1906,1,Plunkett,Edward,"(['fantasy'], ['short story'])"
+THE_GENTLEMAN_noWikiID,2,1908,5,Ollivant,Alfred,novel
+THE_HOUSE_ON_THE_BORDERLAND_Q740473,2,1908,0,Hodgson,William Hope,"(['horror fiction', 'fantasy'], ['novel'])"
+THE_MAN_WHO_WAS_THURSDAY_Q959816,2,1908,0,Chesterton,G. K.,"(['thriller'], ['novel'])"
+THE_WAR_IN_THE_AIR_Q964055,2,1908,3,Wells,H. G. ,"(['apocalyptic fiction', 'science fiction'], ['novel'])"
+ACTIONS_AND_REACTIONS_noWikiID,2,1909,2,Kipling,Rudyard,short stories
+PETER'S_PENCE_noWikiID,2,1909,0,Jacobs,William Wymark,short story
+SPIES_OF_THE_KAISER_noWikiID,2,1909,0,Le Queux,William,novel
+ODOUR_OF_CHRYSANTHEMUMS_Q7078330,2,1911,0,Lawrence,D. H. ,"([], ['short story'])"
+SANDERS_OF_THE_RIVER_noWikiID,2,1911,3,Wallace,Edgar,collection of stories
+THE_BOOK_OF_WONDER_Q7719322,2,1912,0,Plunkett,Edward,"(['fantasy'], ['short story'])"
+THE_SECRET_SHARER_noWikiID,2,1912,0,Conrad,Joseph,story
+THE_MERCENARY_LOVER_noWikiID,2,1913,0,Eccott,W. J. ,novel
+THE_NEW_ROAD_noWikiID,2,1914,0,Munro,Neil,
+THE_BETH_BOOK_noWikiID,7,1897,11,Grand,Sarah,novel
+HELBECK_OF_BANNISDALE_Q19572074,7,1898,4,Ward,Mary Augusta,"([], ['novel'])"
+THE_CHANGELING_noWikiID,7,1898,6,Besant,Walter,novel
+RED_POTTAGE_noWikiID,7,1899,7,Cholmondeley,Mary,novel
+THE_AWKWARD_AGE_noWikiID,7,1899,7,James,Henry,"(['novel'], ['novel'])"
+THE_STORY_OF_THE_TREASURE_SEEKERS_Q7766848,7,1899,4,Nesbit,Edith,"([], ['novel'])"
+LOVE_AND_MR_LEWISHAM_Q4271834,7,1900,3,Wells,H. G.,"(['novel'], ['novel'])"
+TOMMY_AND_GRIZEL_Q124090899,7,1900,4,Barrie,J. M. ,novel
+THE_HERO_noWikiID,7,1901,3,Maugham,William Somerset,nove
+THE_INHERITORS_(CONRAD_AND_FORD_NOVEL)_Q7742035,7,1901,3,Conrad/Huefer,Joseph/Ford M.,"([], ['novel'])"
+THE_TALE_OF_PETER_RABBIT_Q580463,7,1901,3,Potter,Beatrix,"([""children's literature""], [])"
+THE_WOULDBEGOODS_noWikiID,7,1901,5,Nesbit,Edith,novel
+FIVE_CHILDREN_AND_IT_noWikiID,7,1902,5,Nesbit,Edith,novel
+THE_TAILOR_OF_GLOUCESTER_noWikiID,7,1902,1,Potter,Beatrix,children's book
+THE_WINGS_OF_A_DOVE_Q1557588,7,1902,6,James,Henry,"([], ['novel'])"
+WAYFARERS_noWikiID,7,1902,0,Snaith,J. C. ,novel
+THE_AMBASSADORS_Q650571,7,1903,6,James,Henry,"(['novel'], ['novel'])"
+THE_UNTILLED_FIELD_noWikiID,7,1903,1,Moore,George,novel
+THE_WAY_OF_ALL_FLESH_Q255074,7,1903,1,Butler,Samuel,"(['novel'], ['novel'])"
+TALE_OF_TWO_BAD_MICE_noWikiID,7,1904,1,Potter,Beatrix,children's book
+THE_GOLDEN_BOWL_Q1248585,7,1904,1,James,Henry,"(['novel'], ['novel'])"
+THE_PHOENIX_AND_THE_CARPET_Q3795974,7,1904,5,Nesbit,Edith,"(['fantasy'], ['novel'])"
+THE_WHITE_ROOM_noWikiID,7,1904,0,Hume,Fergus,novel
+A_LITTLE_PRINCESS_Q10483376,7,1905,2,Burnett,Frances Hodgson,"([""children's fiction""], ['novel'])"
+A_MODERN_UTOPIA_Q1249074,7,1905,0,Wells,H. G.,"([], ['novel'])"
+THE_MAN_noWikiID,7,1905,1,Stoker,Bram,novel
+KIPPS_Q1249082,7,1906,6,Wells,H. G.,"(['social novel', 'comic novel'], ['novel'])"
+THE_FORSYTE_SAGA_Q735319,7,1906,15,Galsworthy,John,"(['novel'], ['novel'])"
+THE_STORY_OF_THE_AMULET_Q7766831,7,1906,5,Nesbit,Edith,"(['fantasy', ""children's literature""], ['novel'])"
+THE_TALE_OF_MR_JEREMY_FISHER_noWikiID,7,1906,0,Potter,Beatrix,children's book
+THE_ENCHANTED_CASTLE_Q2920166,7,1907,3,Nesbit,Edith,"([""children's novel""], [])"
+THE_GRIM_SMILE_OF_THE_FIVE_TOWNS_Q24255934,7,1907,3,Bennett,Arnold,"([], ['short story'])"
+THE_LONGEST_JOURNEY_Q15999894,7,1907,6,Forster,E.  M. ,novel
+THE_SECRET_AGENT_Q1247666,7,1907,1,Conrad,Joseph,"(['espionage novel'], ['novel'])"
+THREE_WEEKS_noWikiID,7,1907,1,Glyn,Elinor,novel
+A_ROOM_WITH_A_VIEW_Q120288,7,1908,6,Forster,E. M.,"(['romance'], ['novel'])"
+THE_JOLLY_CORNER_Q15240001,7,1908,0,James,Henry,"([], ['short story'])"
+THE_OLD_WIVES'_TALE_noWikiID,7,1908,10,Bennett,Arnold,novel
+THE_WIND_IN_THE_WILLOWS_Q936276,7,1908,1,Grahame,Kenneth,"([""children's novel""], ['novel'])"
+ANN_VERONICA_Q1247736,7,1909,5,Wells,H. G.,"(['feminist novel'], [])"
+ODD_MAN_OUT_noWikiID,7,1909,0,Jacobs,William Wymark,short story
+PANDORA_noWikiID,7,1909,0,James,Henry,novel
+THE_ROSARY_noWikiID,7,1909,0,Barcley,Florence L.,novel
+THE_THREE_BROTHERS_noWikiID,7,1909,1,Phillpotts,Eden,novel
+TONO-BUNGAY_Q1535422,7,1909,7,Wells,H. G. ,"(['science fiction'], ['novel'])"
+HOWARDS_END_Q1146642,7,1910,2,Forster,E. M.,"(['family drama'], ['novel'])"
+MAX_noWikiID,7,1910,0,Thurston,Katherine Cecil,novel
+THE_CLAYHANGER_noWikiID,7,1910,5,Bennett,Arnold,novel
+THE_HISTORY_OF_MR_POLLY_Q2507552,7,1910,0,Wells,H. G. ,"(['comedy'], ['novel'])"
+PETER_AND_WENDY_Q3435337,7,1911,2,Barrie,J. M. ,"(['fantasy'], ['novel'])"
+THE_NEW_MACHIAVELLI_Q10381652,7,1911,1,Wells,H. G. ,"([], ['novel'])"
+THE_SECRET_GARDEN_Q472194,7,1911,1,Burnett,Frances Hodgson,"([""children's book"", 'serialized fiction'], ['novel'])"
+THE_WHITE_PEACOCK_Q7774542,7,1911,6,Lawrence,D. H. ,"(['Hindi'], ['novel'])"
+UNDER_WESTERN_EYES_(NOVEL)_Q3685905,7,1911,3,Conrad,Joseph,"(['novel'], ['novel'])"
+ZULEIKA_DOBSON_Q8075113,7,1911,1,Beerbohm,Max,"(['satire'], ['novel'])"
+CARNIVAL_noWikiID,7,1912,3,Mackenzie,Compton,novel
+CHANCE_Q793748,7,1912,0,Conrad,Joseph,"(['novel'], ['novel'])"
+THE_CROCK_OF_GOLD_(NOVEL)_Q7728134,7,1912,4,Mackenzie,Thomas,"([], ['novel'])"
+THE_OUTCAST_noWikiID,7,1912,1,Penny,F. E. ,novel
+LOST_DIARIES_noWikiID,7,1913,0,Baring,Maurice,short stories
+SONS_AND_LOVERS_Q80771,7,1913,0,Lawrence,D. H. ,"([], ['novel'])"
+STELLA_MARIS_noWikiID,7,1913,0,Locke,William J. ,novel
+THE_DARK_FLOWER_noWikiID,7,1913,1,Galsworthy,John,novel
+THE_VILLAGE_IN_THE_JUNGLE_Q19902832,7,1913,0,Woolf,Leonard,"([], ['novel'])"
+WET_MAGIC_noWikiID,7,1913,0,Nesbit,Edith,children's book
+DUBLINERS_Q459592,7,1914,0,Joyce,James,short stories
+THE_DEMI-GODS_noWikiID,7,1914,0,Stephens,James,narrative
+THE_RAGGED-TROUSERED_PHILANTHROPISTS_Q7759270,7,1914,0,Tressell,Robert,"([], ['novel'])"
+THE_THORN_IN_THE_FLESH_noWikiID,7,1914,0,Lawrence,D. H. ,
+THE_WORLD_SET_FREE_Q5051290,7,1914,0,Wells,H. G. ,"(['science fiction', 'war novel', 'speculative/fantastic fiction', 'science fiction novel'], [])"

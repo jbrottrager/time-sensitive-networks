@@ -1,0 +1,4 @@
+cluster,centre,zone_start,zone_end,scale_spread,full_consensus
+1,1764,1758,1770,12,FALSE
+2,1827,1806,1834,0,FALSE
+3,1891,1886,1896,10,FALSE

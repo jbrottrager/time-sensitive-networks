@@ -1,0 +1,2 @@
+nodes,edges,density,mean_indegree,median_indegree,max_indegree,n_communities,modularity,n_communities_min,n_communities_max,modularity_min,modularity_max,n_leiden
+679,2030,0.004409573335766201,2.9896907216494846,2,20,9,0.7767720765662957,8,11,0.768481461659998,0.7767720765662957,100

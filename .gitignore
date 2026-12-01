@@ -1,0 +1,13 @@
+# large inputs, not versioned
+data/texts/
+data/preprocessed/
+models/
+
+# cached permutation runs (recreated by the R script)
+results/*/cache/
+
+# R / Jupyter
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/

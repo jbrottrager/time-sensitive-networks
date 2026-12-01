@@ -1,0 +1,13 @@
+name: timenets
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26
+  - scipy=1.13
+  - pandas=2.2
+  - scikit-learn=1.5
+  - gensim=4.3.3
+  - spacy=3.7
+  - ipykernel
+  - jupyterlab
